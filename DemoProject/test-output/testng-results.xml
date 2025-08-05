@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-05T16:29:24 IST" name="Default suite" finished-at="2025-08-05T16:29:28 IST" duration-ms="4269">
+    <groups>
+    </groups>
+    <test started-at="2025-08-05T16:29:24 IST" name="Default test" finished-at="2025-08-05T16:29:28 IST" duration-ms="4269">
+      <class name="demoproject.LoginTest">
+        <test-method is-config="true" signature="browserIntializaztion()[pri:0, instance:demoproject.LoginTest@f6efaab]" started-at="2025-08-05T16:29:24 IST" name="browserIntializaztion" finished-at="2025-08-05T16:29:27 IST" duration-ms="3869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserIntializaztion -->
+        <test-method signature="loginBothCorrect()[pri:0, instance:demoproject.LoginTest@f6efaab]" started-at="2025-08-05T16:29:27 IST" name="loginBothCorrect" finished-at="2025-08-05T16:29:28 IST" duration-ms="346" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBothCorrect -->
+      </class> <!-- demoproject.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
